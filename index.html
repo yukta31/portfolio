@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WNGDMVL3');</script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yukta Batra — Software Engineer</title>
@@ -306,6 +313,10 @@ footer{padding:36px 4%;border-top:1px solid var(--border);display:flex;justify-c
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WNGDMVL3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <div class="orb orb-1"></div>
 <div class="orb orb-2"></div>
@@ -832,6 +843,28 @@ if (grid) {
     grid.appendChild(c);
   });
 }
+</script>
+<!-- Data layer events for GA4 via GTM -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var text = (a.textContent || '').trim().slice(0, 60);
+
+    if (/\.pdf($|\?)/i.test(href)) {
+      dataLayer.push({ event: 'resume_download', file_name: href.split('/').pop() });
+    } else if (href.indexOf('mailto:') === 0) {
+      dataLayer.push({ event: 'contact_click', contact_method: 'email' });
+    } else if (/linkedin\.com/i.test(href)) {
+      dataLayer.push({ event: 'contact_click', contact_method: 'linkedin' });
+    } else if (/github\.com/i.test(href)) {
+      dataLayer.push({ event: 'github_click', link_text: text, link_url: href });
+    } else if (/(vercel\.app|onrender\.com|render\.com)/i.test(href) && href.indexOf('yukta-batra.vercel.app') === -1) {
+      dataLayer.push({ event: 'demo_open', link_text: text, link_url: href });
+    }
+  });
 </script>
 </body>
 </html>
