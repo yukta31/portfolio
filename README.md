@@ -17,4 +17,11 @@ The site is instrumented with Google Tag Manager (container `GTM-WNGDMVL3`) send
 | Event | Fires when | Parameters |
 |-------|-----------|------------|
 | `resume_download` | Resume PDF is downloaded | `file_name` |
-|
+| `contact_click` | Email or LinkedIn link is clicked | `contact_method` |
+| `github_click` | Any GitHub link is clicked | `link_text`, `link_url` |
+| `demo_open` | A live project demo is opened | `link_text`, `link_url` |
+
+How it works: a single click listener pushes events to the `dataLayer`, GTM reads them with Custom Event triggers and Data Layer Variables, and GA4 event tags send them to Analytics. Tested in Tag Assistant Preview and GA4 DebugView, then published as a versioned container.
+
+## Built With
+HTML · CSS · JavaScript · Google Tag Manager · Google Analytics 4 · Formspree · Vercel
